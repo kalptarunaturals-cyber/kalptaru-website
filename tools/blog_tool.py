@@ -15,7 +15,7 @@ SPEC.json   = the new post, see SPEC_FIELDS below.
 Charts: put figures in spec["figures"] as chart specs; reference them in
 body_html with {{fig:NAME}}. Chart types: "xy" (line/scatter), "bar", "flow".
 """
-import json, sys, os, html, datetime, math
+import json, sys, os, re, html, datetime, math
 
 BASE = "https://kalptarunaturals.in/"
 WA = "919667551115"
@@ -201,6 +201,25 @@ def sitemap(posts):
     u += [f"<url><loc>{BASE}blog/{x['slug']}.html</loc><lastmod>{x.get('updated', x['date'])}</lastmod><priority>0.7</priority></url>" for x in posts]
     return '<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">\n' + "\n".join(u) + "\n</urlset>\n"
 
+HOME_START, HOME_END = "<!--LATEST-POSTS-START-->", "<!--LATEST-POSTS-END-->"
+
+def home_latest(posts, n=3):
+    """Static 'Latest from the blog' block for the home page, so crawlers reach new posts from the most-crawled page."""
+    if not posts: return HOME_START + HOME_END
+    cards = "".join(f'''<article class="bcard"><p class="eyebrow">{e(x.get("principal_name",""))}</p>
+ <h3><a href="blog/{e(x["slug"])}.html">{e(x["title"])}</a></h3><p>{e(x.get("excerpt",""))}</p>
+ <div class="bmeta"><span>{datetime.date.fromisoformat(x["date"]).strftime("%d %b %Y")}</span><span>{x.get("read_min",6)} min read</span></div></article>''' for x in posts[:n])
+    return (HOME_START + '\n<section class="alt"><div class="wrap"><p class="eyebrow">From the blog</p><h2>Latest formulator guides</h2>'
+            + f'<div class="bcards">{cards}</div><a class="btn" href="blog/index.html">All blog articles</a></div></section>\n' + HOME_END)
+
+def update_home(out, posts):
+    p = os.path.join(out, "index.html")
+    if not os.path.exists(p): return
+    s = open(p, encoding="utf-8").read()
+    if HOME_START not in s: return
+    s = re.sub(re.escape(HOME_START) + ".*?" + re.escape(HOME_END), lambda m: home_latest(posts), s, flags=re.S)
+    open(p, "w", encoding="utf-8").write(s)
+
 def write(out, rel, s):
     p = os.path.join(out, rel); os.makedirs(os.path.dirname(p), exist_ok=True); open(p, "w", encoding="utf-8").write(s)
 
@@ -222,4 +241,5 @@ if __name__ == "__main__":
     write(out, "blog/index.html", index_html(shell, posts))
     write(out, "blog/posts.json", json.dumps(posts, ensure_ascii=False, indent=1))
     write(out, "blog-sitemap.xml", sitemap(posts))
+    update_home(out, posts)
     print("ok", len(posts), "posts")

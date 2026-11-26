@@ -231,7 +231,7 @@ h1{overflow-wrap:break-word}
 .cta-box .btn{background:#fff;color:var(--green)}
 .bcards{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:20px;padding:24px 0 56px}
 .bcard{background:#fff;border:1px solid var(--line);border-radius:14px;padding:22px;display:flex;flex-direction:column;gap:8px}
-.bcard h2{font-family:"Roboto Slab",serif;font-weight:400;font-size:1.2rem;line-height:1.35;margin:0}.bcard h2 a{color:var(--green)}
+.bcard h2,.bcard h3{font-family:"Roboto Slab",serif;font-weight:400;font-size:1.2rem;line-height:1.35;margin:0}.bcard h2 a,.bcard h3 a{color:var(--green)}
 .bcard p{color:var(--muted);margin:0;font-size:.95rem}.bcard .bmeta{margin-top:auto;padding-top:8px}
 @media(max-width:900px){.post{grid-template-columns:1fr}.aside .panel{position:static}}
 .aside h2{font-size:1.35rem;line-height:1.25}.aside .actions{display:flex;flex-wrap:wrap;gap:8px}
