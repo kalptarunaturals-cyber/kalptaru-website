@@ -1,0 +1,148 @@
+{
+ "slug": "anti-aging-serum-ferments-botanicals-collagen",
+ "seo_title": "Anti-Aging Serum Actives: Ferments & Botanicals",
+ "title": "Anti-Aging Serum Actives Beyond Peptides: Korean Ferments, Botanicals, Collagen and Gentle Acids Explained",
+ "desc": "Anti-aging serum and anti-wrinkle cream actives explained: BerryPEP, Icella, VolcanEX, Lavieen, bifida ferment, collagen, algae, CelaSkin and gentle acids.",
+ "lede": "Not every anti-ageing brief calls for a lab-made peptide. Fermented botanicals, collagen, algae and gentle acids bring natural stories, extra hydration and calm skin. Here is every one we supply, explained.",
+ "excerpt": "Anti-ageing series, part 3: BerryPEP, Icella, Lavieen-F, Devil-Pep, VolcanEX-F, Rose-FRC, Bifida Repair, Pro Hydrolyzed Collagen, Porphyridium, CelaSkin, OryCalm, black tea, Well-Age, PHA and AHA.",
+ "ingredients": [
+  "berrypep",
+  "icella",
+  "volcanex-f",
+  "bifida-repair-system"
+ ],
+ "principal": "apep",
+ "principal_name": "A&PEP, SCH and Kalptaru Naturals",
+ "category_label": "Anti-ageing series · Part 3",
+ "keywords": [
+  "anti aging serum",
+  "anti wrinkle cream",
+  "fermented skincare",
+  "ginseng berry skincare",
+  "bifida ferment lysate",
+  "hydrolyzed collagen skin",
+  "Korean anti aging ingredients",
+  "natural anti ageing ingredients"
+ ],
+ "read_min": 4,
+ "keyfacts": [
+  [
+   "15",
+   "ferments, botanicals & gentle actives"
+  ],
+  [
+   "-62%",
+   "elastase, BerryPEP 8% (in vitro)"
+  ],
+  [
+   "0.025%",
+   "Bifida Repair starting dose"
+  ],
+  [
+   "10%",
+   "typical ferment dose"
+  ]
+ ],
+ "ingredient_name": "ferments and botanicals",
+ "ingredient_inci": "Ferment filtrates, lysates and botanical extracts",
+ "figures": {
+  "berry": {
+   "type": "xy",
+   "title": "BerryPEP: matrix-enzyme inhibition by dose",
+   "xlabel": "BerryPEP (%)",
+   "ylabel": "Activity inhibited (%)",
+   "xticks": [
+    0,
+    2,
+    4,
+    6,
+    8
+   ],
+   "yticks": [
+    0,
+    20,
+    40,
+    60,
+    80
+   ],
+   "series": [
+    {
+     "name": "Elastase",
+     "points": [
+      [
+       1,
+       27.6
+      ],
+      [
+       2,
+       38.3
+      ],
+      [
+       4,
+       53.8
+      ],
+      [
+       8,
+       62.1
+      ]
+     ],
+     "color": "#3d4b41"
+    },
+    {
+     "name": "Collagenase",
+     "points": [
+      [
+       1,
+       29
+      ],
+      [
+       2,
+       35
+      ],
+      [
+       4,
+       45
+      ],
+      [
+       8,
+       59
+      ]
+     ],
+     "color": "#c39a4a"
+    }
+   ],
+   "caption": "In vitro assays from the A&amp;PEP BerryPEP technical report."
+  }
+ },
+ "faq": [
+  [
+   "What are fermented skincare ingredients?",
+   "Plant or protein materials broken down by bacteria such as Lactobacillus or Bacillus. Fermentation creates smaller molecules and new compounds that are often gentler and more active on skin."
+  ],
+  [
+   "Which ingredient suits a natural anti wrinkle cream?",
+   "BerryPEP, Icella and Pro Hydrolyzed Collagen give a natural story with supplier efficacy data; add CelaSkin for richness and firmness."
+  ],
+  [
+   "Is Bifida ferment lysate a probiotic?",
+   "It is a lysate of Bifidobacterium, a postbiotic rather than live bacteria, used for repair and barrier support at very low doses."
+  ]
+ ],
+ "sources": [
+  [
+   "A&PEP BerryPEP technical report",
+   "https://kalptarunaturals.in/ingredient/berrypep.html"
+  ],
+  [
+   "Kim J, et al. J Ginseng Res 2017;41:277–283",
+   "https://doi.org/10.1016/j.jgr.2016.05.005"
+  ],
+  [
+   "Semrush keyword data, India database, December 2026",
+   "https://www.semrush.com/"
+  ]
+ ],
+ "date": "2026-12-01",
+ "body_html": "<p>&ldquo;<strong>Anti aging serum</strong>&rdquo; draws about 8,000 searches a month in India and &ldquo;anti wrinkle cream&rdquo; another 4,400. Many of those shoppers want something that feels natural and kind to skin. Korean-style ferments, where lactic bacteria or Bacillus break plant material into smaller, more skin-friendly molecules, fit that brief perfectly. So do collagen, algae and gentle acids.</p>\n\n<h2>Korean ferments from A&amp;PEP</h2>\n<h3><a href=\"../ingredient/berrypep.html\">BerryPEP</a></h3><p class=\"small muted\"><strong>What it is:</strong> Ginseng berry extract + Lactobacillus/ginseng root ferment</p><p>Peptides from ginseng berry, which holds 2–3 times more actives than the root. Inhibits elastase by up to 62%, collagenase by 59% and MMP-1 by 51% in lab tests; a 10% cream improved eye wrinkles in 65% of users at 4 weeks. Preservative-free.</p><p class=\"small\"><strong>Use at:</strong> 1–10% &nbsp;·&nbsp; <strong>Best in:</strong> Premium anti-wrinkle serums</p>\n\n{{fig:berry}}\n<h3><a href=\"../ingredient/icella.html\">Icella</a></h3><p class=\"small muted\"><strong>What it is:</strong> Lactobacillus/collagen/ice-plant ferment lysate</p><p>Fermented ice plant with collagen: moisturising, antioxidant and a lifting feel.</p><p class=\"small\"><strong>Use at:</strong> 10% &nbsp;·&nbsp; <strong>Best in:</strong> Hydrating anti-ageing essences</p>\n\n<h3><a href=\"../ingredient/lavieen-f-skin.html\">Lavieen-F (skin)</a></h3><p class=\"small muted\"><strong>What it is:</strong> Bacillus/mugwort ferment</p><p>Fermented Artemisia for regeneration and anti-wrinkle care.</p><p class=\"small\"><strong>Use at:</strong> 10% &nbsp;·&nbsp; <strong>Best in:</strong> Soothing anti-ageing toners</p>\n\n<h3><a href=\"../ingredient/devil-pep.html\">Devil-Pep</a></h3><p class=\"small muted\"><strong>What it is:</strong> Bacillus/water-caltrop fruit ferment</p><p>Multifunctional: anti-wrinkle, regeneration and anti-acne; also used for hair loss.</p><p class=\"small\"><strong>Use at:</strong> 3–5% &nbsp;·&nbsp; <strong>Best in:</strong> Adult-acne and ageing combo products</p>\n\n<h3><a href=\"../ingredient/volcanex-f.html\">VolcanEX-F</a></h3><p class=\"small muted\"><strong>What it is:</strong> Houttuynia and duckweed ferments with volcanic ash</p><p>Anti-inflammatory, antioxidant and anti-acne as well as anti-ageing.</p><p class=\"small\"><strong>Use at:</strong> 10% &nbsp;·&nbsp; <strong>Best in:</strong> Oily mature skin, clarifying serums</p>\n\n<h3><a href=\"../ingredient/rose-frc.html\">Rose-FRC</a></h3><p class=\"small muted\"><strong>What it is:</strong> Fractionated Rosa centifolia extract</p><p>Antioxidant and anti-inflammatory, improves wrinkles and protects the scalp from UV.</p><p class=\"small\"><strong>Use at:</strong> As per TDS &nbsp;·&nbsp; <strong>Best in:</strong> Rose-themed anti-ageing lines</p>\n\n\n<h2>Repair, collagen and algae</h2>\n<h3><a href=\"../ingredient/bifida-repair-system.html\">Bifida Repair System</a></h3><p class=\"small muted\"><strong>What it is:</strong> Bifida ferment lysate</p><p>A probiotic-derived lysate for rejuvenation, barrier strength and protection against radiation stress.</p><p class=\"small\"><strong>Use at:</strong> 0.025–0.4% &nbsp;·&nbsp; <strong>Best in:</strong> Night repair serums</p>\n\n<h3><a href=\"../ingredient/pro-hydrolyzed-collagen.html\">Pro Hydrolyzed Collagen</a></h3><p class=\"small muted\"><strong>What it is:</strong> Hydrolysed collagen (Daebong LS, Korea)</p><p>Small collagen fragments that moisturise and improve the look of wrinkles.</p><p class=\"small\"><strong>Use at:</strong> 1–5% &nbsp;·&nbsp; <strong>Best in:</strong> Collagen creams and masks</p>\n\n<h3><a href=\"../ingredient/sch-algaetech-porphyridium.html\">SCH AlgaeTech™ Porphyridium</a></h3><p class=\"small muted\"><strong>What it is:</strong> Red microalga extract</p><p>Rich in sulfated polysaccharides: hydrating, anti-ageing and anti-inflammatory.</p><p class=\"small\"><strong>Use at:</strong> 1% &nbsp;·&nbsp; <strong>Best in:</strong> Marine anti-ageing lines</p>\n\n<h3><a href=\"../ingredient/celaskin-celadrin.html\">CelaSkin (Celadrin®)</a></h3><p class=\"small muted\"><strong>What it is:</strong> Cetylated fatty esters (Nutrition21, USA)</p><p>Reduces scaliness, redness and dryness, minimises wrinkles and improves firmness.</p><p class=\"small\"><strong>Use at:</strong> 5–10% &nbsp;·&nbsp; <strong>Best in:</strong> Rich creams for dry mature skin</p>\n\n<h3><a href=\"../ingredient/orycalm.html\">OryCalm</a></h3><p class=\"small muted\"><strong>What it is:</strong> Hydrolysed rice protein (Transactiva, Italy)</p><p>Soothing anti-ageing protein for sensitive skin.</p><p class=\"small\"><strong>Use at:</strong> 1–2% &nbsp;·&nbsp; <strong>Best in:</strong> Sensitive-skin anti-ageing</p>\n\n<h3><a href=\"../ingredient/black-tea-extract.html\">Black Tea Extract</a></h3><p class=\"small muted\"><strong>What it is:</strong> Camellia sinensis leaf extract</p><p>Polyphenol-rich, soothing and anti-ageing; also used in hair growth care.</p><p class=\"small\"><strong>Use at:</strong> As per TDS &nbsp;·&nbsp; <strong>Best in:</strong> Antioxidant day creams</p>\n\n\n<h2>Gentle renewal</h2>\n<h3><a href=\"../ingredient/gluconolactone.html\">Gluconolactone</a></h3><p class=\"small muted\"><strong>What it is:</strong> PHA</p><p>Gentle exfoliation that also hydrates; reduces fine lines and pigmentation.</p><p class=\"small\"><strong>Use at:</strong> 1–5% &nbsp;·&nbsp; <strong>Best in:</strong> Sensitive-skin renewal</p>\n\n<h3><a href=\"../ingredient/brighten-aha.html\">Brighten AHA</a></h3><p class=\"small muted\"><strong>What it is:</strong> Malic, citric, glycolic, lactic and tartaric acids</p><p>A fruit-acid blend that boosts exfoliation, improves tone and reduces fine lines.</p><p class=\"small\"><strong>Use at:</strong> 5–10% &nbsp;·&nbsp; <strong>Best in:</strong> Overnight peels, glow toners</p>\n\n<h3><a href=\"../ingredient/sch-blend-well-age.html\">SCH Blend Well-Age</a></h3><p class=\"small muted\"><strong>What it is:</strong> Potassium azeloyl diglycinate, tetrahydropiperine, glabridin, nonapeptide-1</p><p>Clarifies, brightens, calms and reduces wrinkles; tetrahydropiperine boosts penetration.</p><p class=\"small\"><strong>Use at:</strong> 2–5% &nbsp;·&nbsp; <strong>Best in:</strong> Even-tone anti-ageing serums</p>\n\n\n<h2>Putting it together</h2>\n<table><thead><tr><th>Product idea</th><th>Suggested combination</th></tr></thead><tbody>\n<tr><td>Korean ferment anti-aging serum</td><td>BerryPEP 5% + Icella 10% + Lifting Core 3%</td></tr>\n<tr><td>Rich anti wrinkle cream</td><td>CelaSkin 5% + Pro Hydrolyzed Collagen 3% + PAP4</td></tr>\n<tr><td>Sensitive-skin night serum</td><td>Bifida Repair 0.2% + OryCalm 1% + Gluconolactone 3%</td></tr>\n</tbody></table>\n<p>Previous: <a href=\"collagen-boosting-peptides-peptide-serum-guide.html\">collagen-boosting peptides</a>. Related: <a href=\"longevity-skincare-ingredients-nad-ginseng-berry-resveratrol.html\">longevity skincare ingredients</a>.</p>",
+ "og_logo": "apep.png"
+}

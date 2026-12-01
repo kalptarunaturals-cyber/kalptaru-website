@@ -1,0 +1,191 @@
+{
+ "slug": "tranexamic-acid-azelaic-acid-serum-encapsulated-shellcare",
+ "seo_title": "Tranexamic & Azelaic Acid Serum: Encapsulated Actives",
+ "title": "Tranexamic Acid and Azelaic Acid Serums, Encapsulated: Every SCH ShellCare® Skin Active Explained",
+ "desc": "Tranexamic acid serum and azelaic acid serum, made gentler: all SCH ShellCare encapsulated skin actives explained with dose, data and best use, for India.",
+ "lede": "Tranexamic acid and azelaic acid are two of the most searched serum actives in India. Both work, both can be tricky to formulate, and both get easier inside a biodegradable capsule. Here is every SCH ShellCare® skin active we supply, explained in plain words.",
+ "excerpt": "Encapsulation series, part 1: TRAX, TRAX Plus, GlucoTRAX, AZE, AZE Plus, Gluc Sol, Vit C, Vit C A, encapsulated niacinamide and salicylic acid, what each does and how much to use.",
+ "ingredients": [
+  "sch-shellcare-trax",
+  "sch-shellcare-aze",
+  "sch-shellcare-glucotrax",
+  "sch-shellcare-vit-c"
+ ],
+ "principal": "sch",
+ "principal_name": "Special Chemicals (SCH)",
+ "category_label": "Encapsulation series · Part 1",
+ "keywords": [
+  "tranexamic acid serum",
+  "azelaic acid serum",
+  "encapsulated tranexamic acid",
+  "encapsulated azelaic acid",
+  "encapsulated vitamin C",
+  "encapsulated niacinamide",
+  "SCH ShellCare",
+  "brightening serum ingredients",
+  "melasma serum ingredients",
+  "acne serum ingredients India"
+ ],
+ "read_min": 6,
+ "keyfacts": [
+  [
+   "10",
+   "ShellCare skin actives in one guide"
+  ],
+  [
+   "+20.2%",
+   "skin lightness, 2.5% TRAX gel, day 56"
+  ],
+  [
+   "3–5%",
+   "typical use level"
+  ],
+  [
+   "<40 °C",
+   "add in the cool-down phase"
+  ]
+ ],
+ "ingredient_name": "SCH ShellCare® actives",
+ "ingredient_inci": "Actives in polycaprolactone (PCL) capsules; see each grade",
+ "figures": {
+  "how": {
+   "type": "flow",
+   "title": "How a ShellCare® capsule works",
+   "steps": [
+    [
+     "Active",
+     "TXA, azelaic, vit C",
+     false
+    ],
+    [
+     "PCL shell",
+     "biodegradable",
+     false
+    ],
+    [
+     "On skin",
+     "shell slowly hydrolyses",
+     false
+    ],
+    [
+     "Gradual release",
+     "less sting, longer action",
+     true
+    ]
+   ],
+   "arrows": [
+    "seal",
+    "apply",
+    "release"
+   ],
+   "caption": "Based on the SCH ShellCare® brochure."
+  },
+  "trax": {
+   "type": "xy",
+   "title": "Skin lightness gain with ShellCare TRAX gel",
+   "xlabel": "Day of use",
+   "ylabel": "ΔL vs untreated (%)",
+   "xticks": [
+    0,
+    14,
+    28,
+    42,
+    56
+   ],
+   "yticks": [
+    0,
+    5,
+    10,
+    15,
+    20,
+    25
+   ],
+   "series": [
+    {
+     "name": "2.5% TRAX",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       7.83
+      ],
+      [
+       28,
+       12.11
+      ],
+      [
+       56,
+       20.22
+      ]
+     ],
+     "color": "#3d4b41"
+    },
+    {
+     "name": "0.5% TRAX",
+     "points": [
+      [
+       0,
+       0
+      ],
+      [
+       14,
+       3.74
+      ],
+      [
+       28,
+       6.13
+      ],
+      [
+       56,
+       8.21
+      ]
+     ],
+     "color": "#c39a4a"
+    }
+   ],
+   "caption": "30 women aged 27–53, 15 per dose, 8 weeks. SCH ShellCare® TRAX efficacy tests."
+  }
+ },
+ "faq": [
+  [
+   "Is encapsulated tranexamic acid better than free tranexamic acid?",
+   "Encapsulation adds slow release and protection, and SCH has clinical lightness data on TRAX at 0.5% and 2.5%. Free tranexamic acid also works; the capsule mainly helps comfort, stability and the 'encapsulated' story."
+  ],
+  [
+   "How much SCH ShellCare® AZE should I use for an azelaic acid serum?",
+   "3–5% of the ShellCare® AZE liquid, added below 40 °C. Check the TDS for the azelaic acid content of each batch."
+  ],
+  [
+   "Can TRAX and AZE be used together?",
+   "Yes. They target different pathways: tranexamic acid works on pigment signalling, azelaic acid on pores, redness and marks."
+  ],
+  [
+   "Are ShellCare® capsules biodegradable?",
+   "Yes. PCL is a biodegradable, biocompatible polyester that breaks down by hydrolysis; Vit C A uses natural alginate."
+  ]
+ ],
+ "sources": [
+  [
+   "SCH ShellCare® actives brochure and study reports",
+   "https://kalptarunaturals.in/encapsulation.html"
+  ],
+  [
+   "SCH ShellCare® TRAX efficacy tests",
+   "https://kalptarunaturals.in/ingredient/sch-shellcare-trax.html"
+  ],
+  [
+   "SCH ShellCare® AZE Plus technical data",
+   "https://kalptarunaturals.in/ingredient/sch-shellcare-aze-plus.html"
+  ],
+  [
+   "Semrush keyword data, India database, December 2026",
+   "https://www.semrush.com/"
+  ]
+ ],
+ "date": "2026-12-01",
+ "body_html": "<p>Search data for India tells a clear story: <strong>azelaic acid serum</strong> and <strong>tranexamic acid serum</strong> are each searched tens of thousands of times a month. Shoppers want fewer dark spots, calmer breakouts and an even tone, without stinging. That last part is where many products fail, and where encapsulation helps.</p>\n<p>SCH ShellCare® actives come from Special Chemicals in Barcelona. Each one is a proven active sealed in tiny, biodegradable polycaprolactone (PCL) capsules, dispersed in water. The capsule protects the active in the bottle and lets it out slowly on skin. Below, every ShellCare® skin grade we supply, one by one.</p>\n{{fig:how}}\n<h2>Why put a familiar active in a capsule?</h2>\n<p>Three reasons matter to a brand. <strong>Stability:</strong> vitamin C and other sensitive actives stay potent for longer. <strong>Comfort:</strong> acids reach skin gradually, so there is less sting. <strong>Delivery:</strong> in SCH tests, PCL capsules put about 38% more of a marker inside the skin than the free form after 20 hours. Most grades are pourable liquids used at 3–5% and stirred in below 40 °C.</p>\n\n<h2>Brightening: tranexamic acid, vitamin C and niacinamide</h2>\n<h3><a href=\"../ingredient/sch-shellcare-trax.html\">SCH ShellCare® TRAX</a></h3><p class=\"small muted\"><strong>What it is:</strong> Tranexamic acid (4–6%) in PCL capsules</p><p>Tranexamic acid calms the signals that tell pigment cells to make more melanin, which is why it is a favourite for melasma and stubborn dark patches. In SCH's study on 30 women, a gel with 2.5% TRAX raised skin lightness by 7.8% at day 14, 12.1% at day 28 and 20.2% at day 56. Not irritating, not sensitising and not mutagenic in OECD safety tests.</p><p class=\"small\"><strong>Use at:</strong> 2.5–5% &nbsp;·&nbsp; <strong>Best in:</strong> Dark-spot serums, melasma care, even-tone creams</p>\n\n{{fig:trax}}\n<h3><a href=\"../ingredient/sch-shellcare-trax-plus.html\">SCH ShellCare® TRAX Plus</a></h3><p class=\"small muted\"><strong>What it is:</strong> Tranexamic acid + nonapeptide-1</p><p>Adds nonapeptide-1, a peptide that blocks the hormone (α-MSH) that switches on melanin production at its receptor. Two brightening routes in one ingredient.</p><p class=\"small\"><strong>Use at:</strong> 3–5% &nbsp;·&nbsp; <strong>Best in:</strong> Premium brightening serums, pigmentation spot correctors</p>\n\n<h3><a href=\"../ingredient/sch-shellcare-glucotrax.html\">SCH ShellCare® GlucoTRAX</a></h3><p class=\"small muted\"><strong>What it is:</strong> Tranexamic acid + gluconolactone</p><p>Pairs tranexamic acid with gluconolactone, a gentle PHA exfoliant that also hydrates. Spots fade while the surface looks smoother.</p><p class=\"small\"><strong>Use at:</strong> 3–5% &nbsp;·&nbsp; <strong>Best in:</strong> Brightening toners and essences, sensitive-skin glow serums</p>\n\n<h3><a href=\"../ingredient/sch-shellcare-glucotrax-plus.html\">SCH ShellCare® GlucoTRAX Plus</a></h3><p class=\"small muted\"><strong>What it is:</strong> Tranexamic acid + gluconolactone + nonapeptide-1</p><p>The full brightening trio: spot control, gentle renewal and melanin-signal blocking, designed to improve texture and tone without irritation.</p><p class=\"small\"><strong>Use at:</strong> 3–5% &nbsp;·&nbsp; <strong>Best in:</strong> Hero brightening serums</p>\n\n<h3><a href=\"../ingredient/sch-shellcare-vit-c.html\">SCH ShellCare® Vit C</a></h3><p class=\"small muted\"><strong>What it is:</strong> Pure L-ascorbic acid in PCL capsules</p><p>Pure vitamin C is the gold-standard antioxidant, but it turns yellow and loses strength in water. The capsule shields it from water and oxygen, slowing that colour change.</p><p class=\"small\"><strong>Use at:</strong> 3–7% &nbsp;·&nbsp; <strong>Best in:</strong> Vitamin C serums and creams that stay white longer</p>\n\n<h3><a href=\"../ingredient/sch-shellcare-vit-c-a.html\">SCH ShellCare® Vit C A</a></h3><p class=\"small muted\"><strong>What it is:</strong> 3-O-ethyl ascorbic acid (15–20%) in an alginate–lecithin capsule</p><p>A stable vitamin C derivative with a 24-month shelf life, in a natural alginate shell. Targets dark spots and melasma and supports anti-ageing and calming claims.</p><p class=\"small\"><strong>Use at:</strong> 1–5% &nbsp;·&nbsp; <strong>Best in:</strong> Brightening essences, vitamin C for sensitive skin</p>\n\n<h3><a href=\"../ingredient/sch-encapsulated-niacinamide.html\">SCH Encapsulated Niacinamide</a></h3><p class=\"small muted\"><strong>What it is:</strong> Niacinamide + Laminaria digitata (kelp) extract</p><p>Niacinamide brightens, strengthens the skin barrier and helps control oil. The kelp extract adds hydration and the capsule smooths delivery.</p><p class=\"small\"><strong>Use at:</strong> 3–7% &nbsp;·&nbsp; <strong>Best in:</strong> Daily brightening moisturisers, oil-control gels</p>\n\n<p>We also supply SCH encapsulated arbutin in a lecithin system (pH 4–6, 24-month shelf life) for classic arbutin brightening.</p>\n\n<h2>Acne and renewal: azelaic acid, PHA and salicylic acid</h2>\n<h3><a href=\"../ingredient/sch-shellcare-aze.html\">SCH ShellCare® AZE</a></h3><p class=\"small muted\"><strong>What it is:</strong> Azelaic acid (4–6%) in PCL capsules</p><p>Azelaic acid unclogs pores, calms redness, fades post-acne marks and is antioxidant. Free azelaic acid is hard to dissolve and gritty; the encapsulated liquid simply pours in.</p><p class=\"small\"><strong>Use at:</strong> 3–5% &nbsp;·&nbsp; <strong>Best in:</strong> Azelaic acid serums, anti-acne gels, redness care</p>\n\n<h3><a href=\"../ingredient/sch-shellcare-aze-plus.html\">SCH ShellCare® AZE Plus</a></h3><p class=\"small muted\"><strong>What it is:</strong> Azelaic acid + palmitoyl tripeptide-36</p><p>Adds an antimicrobial peptide that helps rebalance the skin microbiome, curbing S. aureus, for acne-prone and reactive skin. Also brightens dark spots.</p><p class=\"small\"><strong>Use at:</strong> 3–5% &nbsp;·&nbsp; <strong>Best in:</strong> Acne serums with a microbiome story, post-acne mark care</p>\n\n<h3><a href=\"../ingredient/sch-shellcare-gluc-sol.html\">SCH ShellCare® Gluc Sol</a></h3><p class=\"small muted\"><strong>What it is:</strong> Gluconolactone (PHA) in PCL capsules</p><p>Gluconolactone exfoliates more gently than glycolic acid and holds water in the skin. A good acid for sensitive and rosacea-prone users.</p><p class=\"small\"><strong>Use at:</strong> 3–5% &nbsp;·&nbsp; <strong>Best in:</strong> Gentle exfoliating serums, anti-ageing toners</p>\n\n<h3><a href=\"../ingredient/sch-encapsulated-salicylic-acid.html\">SCH Encapsulated Salicylic Acid</a></h3><p class=\"small muted\"><strong>What it is:</strong> Salicylic acid in capsules</p><p>Salicylic acid (BHA) dissolves into oily pores; encapsulation cuts irritation and keeps sebum in check.</p><p class=\"small\"><strong>Use at:</strong> As per TDS &nbsp;·&nbsp; <strong>Best in:</strong> Face washes, acne serums, oily-skin toners</p>\n\n\n<h2>Quick chooser</h2>\n<table><thead><tr><th>Your brief</th><th>Start with</th></tr></thead><tbody>\n<tr><td>Melasma or stubborn dark patches</td><td>TRAX or TRAX Plus</td></tr>\n<tr><td>Dull, uneven, slightly rough skin</td><td>GlucoTRAX / GlucoTRAX Plus</td></tr>\n<tr><td>Vitamin C that does not brown</td><td>Vit C or Vit C A</td></tr>\n<tr><td>Breakouts plus marks</td><td>AZE Plus</td></tr>\n<tr><td>Sensitive skin that still wants an acid</td><td>Gluc Sol</td></tr>\n<tr><td>Oil control and barrier</td><td>Encapsulated niacinamide</td></tr>\n</tbody></table>\n<p>Next in this series: <a href=\"encapsulated-retinol-retinal-bakuchiol-microsponge.html\">encapsulated retinol, retinal and bakuchiol</a>. For the full overview, read <a href=\"encapsulated-cosmetic-ingredients-supplier-india.html\">encapsulated cosmetic ingredients in India</a>.</p>",
+ "og_logo": "sch.png"
+}
