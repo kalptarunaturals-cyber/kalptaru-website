@@ -2,5 +2,22 @@ User-agent: *
 Allow: /
 Disallow: /blog/_shell.html
 Disallow: /_godaddy_backup/
+
+# AI search and assistant crawlers are welcome (so Kalptaru shows up in ChatGPT, Perplexity, Claude, Gemini and Copilot answers)
+User-agent: GPTBot
+User-agent: OAI-SearchBot
+User-agent: ChatGPT-User
+User-agent: PerplexityBot
+User-agent: Perplexity-User
+User-agent: ClaudeBot
+User-agent: Claude-SearchBot
+User-agent: Claude-User
+User-agent: Google-Extended
+User-agent: Applebot-Extended
+User-agent: Bingbot
+Allow: /
+Disallow: /blog/_shell.html
+Disallow: /_godaddy_backup/
+
 Sitemap: https://kalptarunaturals.in/sitemap.xml
 Sitemap: https://kalptarunaturals.in/blog-sitemap.xml
